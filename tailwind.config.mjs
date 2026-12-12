@@ -1,0 +1,1 @@
+export default {content:['./app/**/*.tsx','./components/**/*.tsx'],theme:{extend:{colors:{forest:'#0b2b20',wine:'#5e1423',gold:'#e6cf9a',snow:'#f7f3ea'},fontFamily:{display:['"Cormorant Garamond"','Georgia','serif'],body:['Jost','system-ui','sans-serif']}}}}
